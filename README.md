@@ -14,7 +14,6 @@ SRSymmetry Ahh texture pack
 This repository will include the following:
 
 - Master file
-- NTM file
 
 And maybe later a gregic one if i can be assed
 
